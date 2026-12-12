@@ -107,7 +107,7 @@ def calculate_credit(
             discount_sum += car_data["tradein"]
 
 
-    kasko = 130000 if brand == "Haval" else 170000
+    kasko = 150000 if brand == "Haval" else 170000
 
 
     carprice_base = (
